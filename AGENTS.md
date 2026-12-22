@@ -26,3 +26,6 @@ Everything between the BEGIN and END markers is managed by the platform and repl
 
 <!-- Add project-specific instructions below the END marker; they are this repository's own and survive every sync. -->
 <!-- END REPO-PLATFORM MANAGED -->
+
+- What each file here is served as, to which repositories, and how a repository overrides one: `README.md`. A change here lands in every repository that inherits the file.
+- The pull request templates and the bug report form mirror the `/pr-and-issue-discipline` skill's shapes (its `references/shape-*.md`, above the rule, and its issue shape). A change to a shape lands in the skill first, then here.
