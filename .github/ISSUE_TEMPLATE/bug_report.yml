@@ -3,20 +3,34 @@ description: Something isn't working
 labels: [bug]
 body:
   - type: textarea
-    id: what-happened
+    id: what-breaks
     attributes:
-      label: What happened
-      description: Actual vs expected behavior.
+      label: What breaks
+      description: The command and its output, or the error, as captured. Strip credentials and anything that identifies you, such as a login, a hostname, a home path, or an email. Write `example-user`, `example.com`, `~`, or `example-user@example.com` in their place.
+      placeholder: |
+        ```text
+        $ command
+        output as captured
+        ```
     validations:
       required: true
   - type: textarea
     id: repro
     attributes:
-      label: Steps to reproduce
+      label: Repro
+      description: The fewest steps that show it.
       placeholder: |
         1. ...
         2. ...
-        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected-vs-actual
+    attributes:
+      label: Expected vs actual
+      placeholder: |
+        - **Expected:** ...
+        - **Actual:** ...
     validations:
       required: true
   - type: input
@@ -29,15 +43,7 @@ body:
   - type: input
     id: environment
     attributes:
-      label: Environment
-      description: OS, runtime versions, and anything else relevant.
-    validations:
-      required: false
-  - type: textarea
-    id: logs
-    attributes:
-      label: Logs (optional)
-      description: Relevant log output. **Redact anything that looks like a credential or key.**
-      render: text
+      label: Environment (only when it matters)
+      description: OS or runtime version, for a bug that depends on it.
     validations:
       required: false

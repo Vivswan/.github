@@ -8,6 +8,7 @@ CI, settings, and standards files in Vivswan's repositories are managed by [Vivs
 
 - Changes land through pull requests and are squash-merged; the PR title becomes the commit subject on the default branch.
 - The PR title and every pushed commit subject must be a [Conventional Commit](https://www.conventionalcommits.org/en/v1.0.0/), for example `feat: add X` or `fix(parser): handle Y`. Releases are versioned from these subjects.
+- Where the account default applies, the new-PR form pre-fills a template whose opening comment names the other shapes and the `?template=` link that opens one.
 - By opening a pull request, or offering code in an issue or review for inclusion, you agree to the Contributions section of the repository's `LICENSE.md` where it has one, which licenses that code to the licensor - including for relicensing under any terms - unless you conspicuously say otherwise when you submit it.
 
 ## CI
@@ -18,7 +19,7 @@ CI, settings, and standards files in Vivswan's repositories are managed by [Vivs
 
 ## Security
 
-Never report vulnerabilities in issues or pull requests: the repository's security policy (its Security tab) gives the private reporting route.
+Never report vulnerabilities in issues or pull requests: the repository's security policy (its Security and quality tab) gives the private reporting route.
 
 ## Code of conduct
 
