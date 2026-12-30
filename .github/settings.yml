@@ -108,3 +108,5 @@ rulesets:
         - type: deletion
         - type: required_linear_history
       bypass_actors: []
+actions:
+  can_approve_pull_request_reviews: true
